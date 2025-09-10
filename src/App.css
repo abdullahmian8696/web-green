@@ -1,0 +1,48 @@
+/* App.css */
+.container {
+  max-width: 1200px;
+}
+
+.hero-section {
+  padding: 4rem 0;
+}
+
+/* Ensure consistent spacing */
+section {
+  margin: 2rem 0;
+}
+
+/* Custom container overrides for better control */
+.App .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+@media (min-width: 1400px) {
+  .App .container {
+    max-width: 1320px;
+    padding: 0 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .App .container {
+    padding: 0 15px;
+  }
+}
+
+/* Full-width sections */
+.App .container-fluid {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Section spacing */
+.App main > .container {
+  margin: 3rem auto;
+}
+
+.App main > .container-fluid {
+  margin: 0;
+}
